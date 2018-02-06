@@ -1,1 +1,1 @@
-Config File
+[[Configuration File|Configuration File]]
