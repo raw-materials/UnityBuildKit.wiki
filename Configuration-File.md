@@ -16,3 +16,12 @@
     }
 }
 ```
+
+To generate a configuration file, run the following command in Terminal:
+```
+UnityBuildKit config
+```
+This will generate a file named `ubconfig.json` for you to edit with your specific project properties.
+
+### iOS Configuration
+### Unity Configuration
